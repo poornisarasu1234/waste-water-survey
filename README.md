@@ -8,9 +8,13 @@ The goal is to use data analysis techniques to identify patterns, variability, a
 🎯 Objectives
 
 Analyze viral concentration trends in wastewater
+
 Identify patterns and anomalies in detection rates
+
 Perform statistical analysis for better understanding
+
 Use visualization techniques to uncover insights
+
 Support early detection of disease outbreaks
 
 
